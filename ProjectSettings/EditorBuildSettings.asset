@@ -14,6 +14,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Credits.unity
     guid: e7f8dd7b6e800f142a7bd315af8f35bc
+  - enabled: 1
+    path: Assets/Scenes/ScapeRoom.unity
+    guid: daca22a27c3a75648b7850a21ac4cd25
+  - enabled: 1
+    path: Assets/Scenes/ScapeRoomOptions.unity
+    guid: b51ed755b46de7c469ab953760e7f8d7
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
