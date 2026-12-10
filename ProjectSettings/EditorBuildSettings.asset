@@ -21,5 +21,8 @@ EditorBuildSettings:
     path: Assets/Scenes/ScapeRoomOptions.unity
     guid: b51ed755b46de7c469ab953760e7f8d7
   m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 17179bddea0e97a42a6954c5e5d5a754, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 2db4fca51af8a354aa0f76482552c768, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: b2ae8d40d6e9c8a439fb5436673ffe2c, type: 2}
   m_UseUCBPForAssetBundles: 0
