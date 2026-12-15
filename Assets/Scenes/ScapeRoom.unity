@@ -319,6 +319,7 @@ GameObject:
   - component: {fileID: 1705083947}
   - component: {fileID: 1705083946}
   - component: {fileID: 1705083945}
+  - component: {fileID: 1705083948}
   m_Layer: 0
   m_Name: XR Origin
   m_TagString: Untagged
@@ -366,7 +367,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1705083942}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1019dd26085159146aabaa736491d403, type: 3}
   m_Name: 
@@ -405,6 +406,19 @@ MonoBehaviour:
       m_Calls: []
   m_PlanePrefab: {fileID: 5152842238429616161, guid: 00b20bb5f2105e4439b516af7b09996b, type: 3}
   m_DetectionMode: -1
+--- !u!114 &1705083948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1705083942}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ae1ec23bfb26ec4a8e44cde0e88dcf8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlaceMultipleObjectsOnPlaneNewInputSystem
+  placedPrefab: {fileID: 919132149155446097, guid: 5a07023eb84bacb42b2d242e7b456f1b, type: 3}
 --- !u!1 &1794110053
 GameObject:
   m_ObjectHideFlags: 0
