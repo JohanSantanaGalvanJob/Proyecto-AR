@@ -418,7 +418,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ae1ec23bfb26ec4a8e44cde0e88dcf8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlaceMultipleObjectsOnPlaneNewInputSystem
-  placedPrefab: {fileID: 919132149155446097, guid: 5a07023eb84bacb42b2d242e7b456f1b, type: 3}
+  placedPrefab: {fileID: 9064068937608525897, guid: 83a159f97e8612449822002e15037d7e, type: 3}
 --- !u!1 &1794110053
 GameObject:
   m_ObjectHideFlags: 0
