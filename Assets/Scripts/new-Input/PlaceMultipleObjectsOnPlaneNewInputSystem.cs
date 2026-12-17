@@ -31,6 +31,9 @@ public class PlaceMultipleObjectsOnPlaneNewInputSystem : MonoBehaviour
     [Tooltip("Instantiates this prefab on a plane at the touch location.")]
     GameObject placedPrefab;
 
+    [SerializeField]
+    private Vector3 rotationOffset = Vector3.zero;
+
     /// <summary>
     /// The instantiated object.
     /// </summary>
@@ -69,21 +72,35 @@ public class PlaceMultipleObjectsOnPlaneNewInputSystem : MonoBehaviour
         controls.control.Disable();
     }
 
-    void OnPress(Vector3 position)
-    {
-        // Check if the raycast hit any trackables.
-        if (aRRaycastManager.Raycast(position, hits, TrackableType.PlaneWithinPolygon))
-        {
-            // Raycast hits are sorted by distance, so the first hit means the closest.
+    void OnPress(Vector3 position) {
+        if (aRRaycastManager.Raycast(position, hits,
+            TrackableType.PlaneWithinPolygon)) {
             var hitPose = hits[0].pose;
 
-            // Instantiated the prefab.
-            spawnedObject = Instantiate(placedPrefab, hitPose.position, hitPose.rotation);
+            Vector3 direction = Camera.main.transform.position
+                              - hitPose.position;
 
-            // To make the spawned object always look at the camera. Delete if not needed.
-            Vector3 lookPos = Camera.main.transform.position - spawnedObject.transform.position;
-            lookPos.y = 0;
-            spawnedObject.transform.rotation = Quaternion.LookRotation(lookPos);
+            direction.y = 0;
+
+            Quaternion rotation = direction.sqrMagnitude > 0.0001f
+                ? Quaternion.LookRotation(direction)
+                : hitPose.rotation;
+
+            rotation *= Quaternion.Euler(rotationOffset);
+
+            // Colocar el objeto.
+            spawnedObject = Instantiate(
+                placedPrefab,
+                hitPose.position,
+                rotation
+            );
+
+            // Guardar los datos del objeto.
+            ARGameManager.Instance.AddObject(
+                placedPrefab,
+                spawnedObject.transform.position,
+                spawnedObject.transform.rotation
+            );
         }
     }
 }
