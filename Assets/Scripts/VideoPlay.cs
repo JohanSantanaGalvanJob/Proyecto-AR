@@ -25,6 +25,7 @@ public class VideoPlay : MonoBehaviour {
 
 
 
+
     void DetectarToque(Vector2 posicion) {
         Ray ray = arCamera.ScreenPointToRay(posicion);
 
