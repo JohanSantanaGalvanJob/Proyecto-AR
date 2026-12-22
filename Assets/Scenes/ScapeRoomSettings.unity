@@ -149,7 +149,7 @@ Transform:
   m_GameObject: {fileID: 56061778}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 319.06448, y: 591.50684, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -215,7 +215,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_PlanePrefab: {fileID: 5152842238429616161, guid: 00b20bb5f2105e4439b516af7b09996b, type: 3}
-  m_DetectionMode: -1
+  m_DetectionMode: 1
 --- !u!114 &56061784
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1228,7 +1228,7 @@ MonoBehaviour:
   m_FocusMode: -1
   m_LightEstimationMode: -1
   m_AutoFocus: 1
-  m_ImageStabilization: 0
+  m_ImageStabilization: 1
   m_LightEstimation: 0
   m_FacingDirection: 1
   m_RenderMode: 0
@@ -1318,7 +1318,7 @@ Transform:
   m_GameObject: {fileID: 2098592453}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 319.06448, y: 591.50684, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
