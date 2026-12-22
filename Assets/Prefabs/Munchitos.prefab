@@ -87,5 +87,44 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5a07023eb84bacb42b2d242e7b456f1b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -3312299852860381065}
   m_SourcePrefab: {fileID: 100100000, guid: 5a07023eb84bacb42b2d242e7b456f1b, type: 3}
+--- !u!1 &9064068937608525897 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 5a07023eb84bacb42b2d242e7b456f1b, type: 3}
+  m_PrefabInstance: {fileID: 8145713740520867096}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-3312299852860381065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9064068937608525897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07b8af655deff464fa329f04d78ab9e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Questions
+  panel: {fileID: 2839864950335622778, guid: d5589b8824458ae42a4651e3a31165c6, type: 3}
+  arCamera: {fileID: 0}
+  respuestas:
+  - "Ni conservantes, ni colorantes artificiales, ni tampoco gl\xFAten."
+  - "Solamente no tiene gl\xFAten."
+  - No tiene conservantes ni cololorantes artificiales.
+  - No tiene colorantes artificiales.
+  - Frituritas
+  - Potato
+  - PatataSnack
+  - Fritolay
+  preguntas:
+  - Munchitos no tiene...
+  - "\xBFC\xF3mo se llamaban los munchitos antes?"
+  pregunta: {fileID: 0}
+  respuesta1: {fileID: 0}
+  respuesta2: {fileID: 0}
+  respuesta3: {fileID: 0}
+  respuesta4: {fileID: 0}
